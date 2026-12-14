@@ -1,0 +1,10 @@
+farmer_id,farmer_name,village,visit_date,visit_status
+F001,Asha Patel,Village A,2026-12-10,Completed
+F002,Ravi Kumar,Village A,2026-12-11,Pending
+F003,Meena Shah,Village A,2026-12-12,Pending
+F004,Imran Khan,Village B,2026-12-12,Completed
+F005,,Village B,2026-12-13,Completed
+F006,Kavita Rao,Village C,2026-12-13,Rescheduled
+F007,Dev Patel,Village C,not-a-date,Unknown
+F008,Nisha Das,Village D,2026-12-14,Pending
+F008,Nisha Das,Village D,2026-12-14,Pending
